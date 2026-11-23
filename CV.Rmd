@@ -28,6 +28,10 @@ fontsize: 11pt
 linkcolor: blue
 urlcolor: blue
 
+header-includes:
+  \usepackage[normalem]{ulem}
+  # The package ulem allows the command \uline for underlining.
+
 # I removed code from the file svm-latex-cv.tex that put page numbers in the
 # bottom right corner. I like one page number at the bottom. Before I cut
 # the code there was a second page number in the bottom right corner in the
@@ -175,6 +179,9 @@ Suhel, Golam,* Joseph T. Lariscy, Wesley James, and Nayeem Hasan.* Social Patter
 # Selected Presentations at Professional Meetings
 
 *ASA = American Sociological Association, IAPHS = Interdisciplinary Association for Population Health Sciences, PAA = Population Association of America, SDA = Southern Demographic Association, SSS = Southern Sociological Society*
+
+Lariscy, Joseph T., Rafia Akter,* Dustin Brown, and Benjamin Walker. "Lifespan Inequality Trends among Canadian Provinces and Territories." Accepted for oral session at 2027 PAA
+
 
 Brown, Dustin C., Benjamin H. Walker, Chi-Tsun Chiu, and Joseph T. Lariscy. "State-Level Trends in Disability Free Life Expectancy in the United States Between 2010 and 2024." SDA, October 9, 2026
 
@@ -488,22 +495,22 @@ Lariscy, Joseph T. “Latino Healthcare Coverage in an Emerging Gateway Southern
 
 # Professional Service
 
-\underline{Reviewer}  
+\uline{Reviewer}  
 *American Journal of Sociology*, *American Sociological Review*, *Annals of Epidemiology*, *Biodemography and Social Biology*, *BMJ Open*, *Demographic Research*, *Demography*, *Epidemiology*, *Ethnicity and Health*, *Innovations in Aging*, *International Migration Review*, *Journal of Aging and Health*, *Journal of Gerontology: Series B*, *Journal of Health and Social Behavior*, *Journal of Immigrant and Minority Health*, *Journal of Racial and Ethnic Disparities*, *Nicotine and Tobacco Research*, *PLoS One*, *Population Research and Policy Review*, *Population Studies*, *Research on Aging*, *Social Currents*, *Social Forces*, *Social Science & Medicine*, *Social Science & Medicine–Population Health*, *Social Science Research*, *Sociological Quarterly*, *Sociological Science*, *Sociological Spectrum*, *Sociology of Race and Ethnicity*, *Socius*
 
-\underline{Service to Academic Journals}  
+\uline{Service to Academic Journals}  
 2024–present &nbsp;Associate Editor, *Population Research and Policy Review*  
 2024–present &nbsp;Editorial Board, *Contexts*  
 2021–23 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Editorial Board, *Journal of Health and Social Behavior*  
 
-\underline{Service to Texas A\&M University}  
+\uline{Service to Texas A\&M University}  
 2025–present &nbsp;Executive Council, Department of Sociology  
 2025–present &nbsp;Awards Committee, Department of Sociology  
 2024–2025 &nbsp; &nbsp; &nbsp;Graduate Program and Evaluation Committee, Department of Sociology  
 2024 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;Chair, Faculty Search Committee (Demography and Health), Department of  
 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Sociology  
 
-\underline{Service to University of Memphis}  
+\uline{Service to University of Memphis}  
 2022–2024 &nbsp; &nbsp; &nbsp; &nbsp; Webmaster, Department of Sociology  
 2020–2024 &nbsp; &nbsp; &nbsp; &nbsp; Director of Graduate Studies, Department of Sociology  
 2015–2024 &nbsp; &nbsp; &nbsp; &nbsp; Graduate Committee, Department of Sociology  
@@ -524,7 +531,7 @@ Lariscy, Joseph T. “Latino Healthcare Coverage in an Emerging Gateway Southern
 2017 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Session Moderator, National Conference on Undergraduate Research  
 2016 (spring)	&nbsp; &nbsp; Comprehensive Exam Committee, Department of Sociology
 
-\underline{Service to Professional Organizations}  
+\uline{Service to Professional Organizations}  
 2027 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Organizing Committee for Section on Sociology of Population,  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; American Sociological Association meeting  
 2027 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Organizing Committee for Section on Aging and the Life Course,  
@@ -550,7 +557,7 @@ Lariscy, Joseph T. “Latino Healthcare Coverage in an Emerging Gateway Southern
 2018–19 &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;Student Paper Competition Committee, Southern Demographic Association  
 2016–18 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Member, Board of Directors, Southern Demographic Association (three-year term)  
 
-\underline{Service to Discipline}  
+\uline{Service to Discipline}  
 2026 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Roundtable Presider, “Health Disparities”  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Section on Sociology of Population, American Sociological Association meeting  
 2026 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Session Discussant, “Racial/Ethnic Inequalities in Mortality”  
